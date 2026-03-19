@@ -1,0 +1,9 @@
+Start program
+Ask user for first number
+Ask user for second number
+Ask user to select operation (+, -, *, /)
+Perform calculation         -if divide and second number = 0, show error
+Store calculation in history array
+Display result
+Display all previous calculations
+End program
